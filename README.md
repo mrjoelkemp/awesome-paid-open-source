@@ -31,6 +31,8 @@
 - [Open Source Infrastructure](https://storify.com/Lukasaoz/open-source-infrastructure-white-paper) by Cory Benfield
 - [The Unseen Labor Behind Our Digital Infrastructure](https://fordfoundcontent.blob.core.windows.net/media/2976/roads-and-bridges-the-unseen-labor-behind-our-digital-infrastructure.pdf) by Nadia Eghbal
 - [Ask HN: Getting paid to work on open source full-time?](https://news.ycombinator.com/item?id=6660923) Discussion on Hacker News
+- [The Money In Open-Source Software](https://techcrunch.com/2016/02/09/the-money-in-open-source-software/) by Max Schireson at TechCrunch
+- [Yes, You Can Make Money with Open Source](https://hbr.org/2013/01/yes-you-can-make-money-with-op) by Igor Faletski at Harvard Business Review
 
 ### Reference
 
