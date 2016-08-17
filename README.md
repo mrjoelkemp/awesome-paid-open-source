@@ -46,6 +46,9 @@
 - [BountySource](https://www.bountysource.com)
 - [Open Collective](https://opencollective.com/opensource)
 - [Indiegogo](https://www.indiegogo.com)
+- [Pledgie](https://pledgie.com)
+- [Flattr](https://flattr.com)
+- [Mozilla grants](https://www.mozilla.org/en-US/grants/)
 
 ### Payment Platforms
 
@@ -65,6 +68,7 @@
 - [Software Freedom Conservancy](https://sfconservancy.org/members/apply)
 - [Linux Foundation](https://www.linuxfoundation.org/projects)
 - [Open Source Robotics Foundation](http://www.osrfoundation.org)
+- [Mozilla foundation](https://www.mozilla.org/en-US/foundation/)
 
 ### Example Projects
 
